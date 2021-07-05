@@ -5,7 +5,7 @@
 * [Casing Design][casingDesign]
 * [Software Patch Installation][patchInstall]
 * [Wiring][WiringConn]
-* [Patches] [PatchesDemo]
+* [Patches][PatchesDemo]
 
 
 
