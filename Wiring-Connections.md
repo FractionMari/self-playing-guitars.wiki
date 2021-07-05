@@ -247,4 +247,217 @@ This page describes the wiring connections of the interactive guitar system
 
 <img src="https://github.com/emoninet2/InteractiveGuitar/blob/master/documentation/SegmentB_stacked.jpg" width="800">
 <img src="https://github.com/emoninet2/InteractiveGuitar/blob/master/documentation/Connections.jpg" width="800">
+** When using The Sharp 2y0a02 IR sensor, the connection is a bit different: **
 <img src="https://github.com/FractionMari/self-playing-guitars/blob/master/wiki/assets/ConnectionsSharpIR.jpg" width="800">
+
+**The table below shows how the inlets and outlets are connected from the sensors, through the bela board to PD**
+
+<table>
+	<tbody>
+  <tr>
+   <td><strong>Bela</strong>
+</p>
+   </td>
+   <td><strong>Pd</strong>
+</p>
+   </td>
+   <td><strong>Wiring conn.</strong>
+</p>
+   </td>
+   <td><strong>Sensor/ hardware inlet/outlet</strong>
+</p>
+   </td>
+  </tr>
+  <tr>
+   <td><strong>Inlets:</strong>
+</p>
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Audio in LEFT
+</p>
+   </td>
+   <td>adc~ 1
+</p>
+   </td>
+   <td>J6 - 2
+</p>
+   </td>
+   <td>Mic
+</p>
+   </td>
+  </tr>
+  <tr>
+   <td>
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>ANALOG IN 0
+</p>
+   </td>
+   <td>adc~ 3
+</p>
+   </td>
+   <td>J4 - 10
+</p>
+   </td>
+   <td>Accel X
+</p>
+   </td>
+  </tr>
+  <tr>
+   <td>ANALOG IN 1
+</p>
+   </td>
+   <td>adc~ 4
+</p>
+   </td>
+   <td>J4 - 9
+</p>
+   </td>
+   <td>Accel Y
+</p>
+   </td>
+  </tr>
+  <tr>
+   <td>ANALOG IN 2
+</p>
+   </td>
+   <td>adc~ 5
+</p>
+   </td>
+   <td>J4 - 8
+</p>
+   </td>
+   <td>Accel Z
+</p>
+   </td>
+  </tr>
+  <tr>
+   <td>
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>ANALOG IN 5
+</p>
+   </td>
+   <td>adc~ 8
+</p>
+   </td>
+   <td>J4 - 5
+</p>
+   </td>
+   <td>Proximity
+</p>
+   </td>
+  </tr>
+  <tr>
+   <td><strong>Outlets:</strong>
+</p>
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>ANALOG OUT 2
+</p>
+   </td>
+   <td>dac~ 5
+</p>
+   </td>
+   <td>J5 - 8
+</p>
+   </td>
+   <td>LED R
+</p>
+   </td>
+  </tr>
+  <tr>
+   <td>ANALOG OUT 1
+</p>
+   </td>
+   <td>dac~ 4
+</p>
+   </td>
+   <td>J5 - 9
+</p>
+   </td>
+   <td>LED G
+</p>
+   </td>
+  </tr>
+  <tr>
+   <td>ANALOG OUT 0
+</p>
+   </td>
+   <td>dac~ 3
+</p>
+   </td>
+   <td>J5 - 10
+</p>
+   </td>
+   <td>LED B
+</p>
+   </td>
+  </tr>
+  <tr>
+   <td>
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>SPEAKER OUT LEFT
+</p>
+   </td>
+   <td>dac~2
+</p>
+   </td>
+   <td>
+   </td>
+   <td>Speaker out
+</p>
+   </td>
+  </tr>
+  <tr>
+   <td>SPEAKER OUT LEFT
+</p>
+   </td>
+   <td>dac~1
+</p>
+   </td>
+   <td>
+   </td>
+   <td>Speaker out
+</p>
+   </td>
+  </tr>
+
+	
+</table>
